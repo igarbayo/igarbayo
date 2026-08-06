@@ -17,13 +17,11 @@ Integrated management system to prevent and reduce Non-Revenue Water (NRW) for m
 
 ### BFG-I
 
-Award-winning project developed during HackUDC 2026. This project secured 1st place in the Alén Space (GMV) challenge and 2nd place in the general GPUL awards. It was distinguished as the only project to receive two separate prizes during the entire competition.
+A satellite-to-ground **DOOM** streaming system over simulated LEO links built in **C**, using H.264 video compression, RTP/UDP packetization, and a lock-free ring buffer to deliver **interactive gameplay** under extreme bandwidth and latency constraints. Award-winning project developed during HackUDC 2026, securing 1st place in the Alén Space (GMV) track and 2nd place in the general GPUL awards.
 
-A satellite-to-ground **DOOM** streaming system over simulated LEO links built in **C**, using H.264 video compression, RTP/UDP packetization, and a lock-free ring buffer to deliver **interactive gameplay** under extreme bandwidth and latency constraints.
+### Insider detection (not public)
 
-### CFG (insider detection) (not public)
-
-A data-driven algorithm designed to detect insider trading within prediction markets, fully engineered in Python. The system architecture is optimized for high performance, utilizing Redis Queues for real-time communication and Celery for parallel data processing.
+A data-driven algorithm designed to detect insider trading within prediction markets, engineered in Python and R. The system architecture is optimized for high performance, utilizing Redis Queues for real-time communication and Celery for parallel data processing.
 
 ## Github Stats
 
