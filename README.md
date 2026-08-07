@@ -7,7 +7,7 @@ Last year double major student in **Mathematics & Computer Engineering** at **[U
 
 ## Work Experience 💼
 
-- During Summer 2026, I worked as a **Research Intern** at **[CiTIUS (USC)](https://citius.gal/)**, researching **open-world object discovery with semantic grounding**: detecting and segmenting object categories never seen during training, and grounding those discoveries in language through vision-language models.
+- During Summer 2026, I worked as a **Research Intern** at **[CiTIUS (USC)](https://citius.gal/)**, researching **open-world object discovery with semantic grounding**: detecting and segmenting object categories never seen during training, and grounding those discoveries semantically.
 - During Summer 2025 & 2026, I worked as a **Development Intern** at **IGM Web (Grupo Hotusa)**, handling the full lifecycle of a monitoring internal tool to observe real-time performance and a Kafka horizontal autoscaler to handle OTA requests.
 - During Summer 2024, I worked as a **Machine Learning Intern** at **IDIS**, applying ML classification techniques, including ensemble classifiers, for predicting onset of breast cancer.
 
