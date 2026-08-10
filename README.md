@@ -2,7 +2,7 @@
 
 Last year double major student in **Mathematics & Computer Engineering** at **[USC](https://www.usc.gal/en/studies/degrees/engineering-and-architecture/double-degree-informatics-engineering-and-mathematics-2nd-edition)**
 
-> 🏆 **HackUDC 2026** — part of the **only team to win two awards** at the event: **1st place** in the Alén Space (GMV) track and **2nd place** in the general GPUL awards.
+> 🏆 **HackUDC 2026** — part of the **only team to win two awards** at the event: **1st place** in the Alén Space (GMV) track and **2nd place** in the general GPUL awards.  
 > 🏆 **Akademia (Bankinter Innovation Foundation)** — winner of the 2023-2024 edition.
 
 ## Work Experience 💼
@@ -23,11 +23,11 @@ My main long-term project: an integrated system that helps **municipalities dete
 
 A satellite-to-ground **DOOM** streaming system over simulated LEO links, written in **C**. Headless DOOM runs on the satellite, encodes its framebuffer to **H.264 (QCIF, 20 FPS)** and streams it to a ground station over **RTP/UDP**, with bidirectional keyboard control on a separate UDP uplink and a lock-free ring buffer to keep gameplay interactive under extreme bandwidth and latency constraints. The project behind the double award at HackUDC 2026.
 
-### HackUPC 2026 — [HackUPC-2026](https://github.com/igarbayo/HackUPC-2026)
+### Xeitech — [HackUPC-2026](https://github.com/igarbayo/HackUPC-2026)
 
 Automated warehouse simulator built for the **Inditex challenge** at HackUPC 2026. Boxes arrive on an input belt, are stored in aisles by shuttles and packed onto pallets by a robotic arm, all on top of a discrete-event **C++17** engine that models throughput and bottlenecks of the real logistics flow.
 
-### open-source — [open-source](https://github.com/igarbayo/open-source)
+### [open-source](https://github.com/igarbayo/open-source)
 
 An agent skill (**Claude Code**, **OpenCode**) that generates a project's complete open source governance in one shot: README, LICENSE, REUSE/SPDX headers, CONTRIBUTING and more. Built so any project — hackathon submissions included — can go from zero to compliant in minutes.
 
@@ -39,7 +39,7 @@ A **P2P distributed computing network that repurposes old phones as compute node
 
 An **event-driven REST API** to manage a fleet of medication delivery drones, in **Python**, with a chatbot interface for real-time interaction and fleet monitoring over **MQTT**.
 
-### Akademia — [Akademia](https://github.com/igarbayo/Akademia)
+### [Akademia](https://github.com/igarbayo/Akademia)
 
 Business intelligence algorithm in **R** that identifies the **100 best daycare locations in Spain**, combining demographic, socioeconomic and competition data. **Winning project of the Akademia 2023-2024 programme**, from the Bankinter Innovation Foundation.
 
